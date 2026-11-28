@@ -21,5 +21,6 @@ if(n<0)
       {
         printf("digit %d frequency is %d ", i, freq[i]);
       }
+    }
       return 0;
 }
